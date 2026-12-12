@@ -1,0 +1,14 @@
+{
+  "id": "support.urgency",
+  "version": "1.0.0",
+  "task_type": "score",
+  "head": "fixed_label",
+  "instructions": "How urgent is this message?",
+  "options": [
+    {"key": "low", "text": "Can wait."},
+    {"key": "medium", "text": "Should be handled soon."},
+    {"key": "high", "text": "Needs a person now."}
+  ],
+  "thresholds": {"default_min_prob": 0.0},
+  "numeric_range": [0, 1]
+}

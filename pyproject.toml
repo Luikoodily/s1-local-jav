@@ -1,0 +1,27 @@
+[project]
+name = "s1-local"
+version = "0.1.0"
+description = "Local System One decision engine. Phase 0 is the foundation only."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy",
+  "pydantic>=2",
+  "pyyaml",
+  "safetensors",
+  "scikit-learn",
+  "transformers",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

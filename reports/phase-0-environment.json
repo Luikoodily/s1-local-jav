@@ -1,0 +1,49 @@
+{
+  "bf16_supported": true,
+  "cpu_tensor": {
+    "device": "cpu",
+    "ok": true,
+    "sum": 6.0
+  },
+  "cuda_available": true,
+  "cuda_matmul": {
+    "ok": true,
+    "result": [
+      [
+        7.0,
+        10.0
+      ],
+      [
+        15.0,
+        22.0
+      ]
+    ]
+  },
+  "cuda_tensor_allocation": {
+    "device": "cuda:0",
+    "ok": true,
+    "shape": [
+      2,
+      3
+    ],
+    "sum": 6.0
+  },
+  "disk": {
+    "all_on_d": true,
+    "hf_home": "D:\\Luis-world\\Learnings\\Luis lab\\02-Automation\\jev model ai\\cache\\huggingface",
+    "huggingface_hub_cache": "D:\\Luis-world\\Learnings\\Luis lab\\02-Automation\\jev model ai\\cache\\huggingface\\hub",
+    "pip_cache_dir": "D:\\Luis-world\\Learnings\\Luis lab\\02-Automation\\jev model ai\\cache\\pip",
+    "temp_dir": "D:\\Luis-world\\Learnings\\Luis lab\\02-Automation\\jev model ai\\tmp",
+    "torch_home": "D:\\Luis-world\\Learnings\\Luis lab\\02-Automation\\jev model ai\\cache\\torch",
+    "torch_hub_dir": "D:\\Luis-world\\Learnings\\Luis lab\\02-Automation\\jev model ai\\cache\\torch\\hub",
+    "transformers_cache": "D:\\Luis-world\\Learnings\\Luis lab\\02-Automation\\jev model ai\\cache\\huggingface\\transformers"
+  },
+  "gpu_memory_bytes": 6441926656,
+  "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "ok": true,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_executable": "D:\\Luis-world\\Learnings\\Luis lab\\02-Automation\\jev model ai\\s1-local\\.venv\\Scripts\\python.exe",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "torch_cuda_build": "12.8",
+  "torch_version": "2.9.1+cu128"
+}

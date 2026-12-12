@@ -1,0 +1,243 @@
+{
+  "annotation_count": 32,
+  "confirmed_count": 0,
+  "confirmed_label_counts": {},
+  "dataset_version": "0.1.0",
+  "eligible_for_reported_score": false,
+  "example_count": 30,
+  "issues": [
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g01-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g01-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g01-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g02-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g02-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g02-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g03-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g03-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g03-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g04-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g04-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g04-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g05-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g05-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g05-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g06-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g06-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g06-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g07-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g07-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g07-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g08-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g08-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "annotation_disagreement",
+      "detail": "low,medium",
+      "example_id": "syn-g08-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g08-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g08-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g09-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "proposed",
+      "example_id": "syn-g09-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g09-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g10-route",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g10-is_refund",
+      "severity": "review"
+    },
+    {
+      "code": "unresolved_review",
+      "detail": "needs_human_confirmation",
+      "example_id": "syn-g10-urgency",
+      "severity": "review"
+    },
+    {
+      "code": "insufficient_examples",
+      "detail": "support.is_refund confirmed floor 50, smallest class 0",
+      "example_id": null,
+      "severity": "review"
+    },
+    {
+      "code": "insufficient_examples",
+      "detail": "support.route confirmed floor 50, smallest class 0",
+      "example_id": null,
+      "severity": "review"
+    },
+    {
+      "code": "insufficient_examples",
+      "detail": "support.urgency confirmed floor 50, smallest class 0",
+      "example_id": null,
+      "severity": "review"
+    }
+  ],
+  "origin": "synthetic",
+  "proposed_label_counts": {
+    "support.is_refund": {
+      "no": 4,
+      "yes": 2
+    },
+    "support.route": {
+      "refund": 2,
+      "replacement": 1,
+      "technical_support": 2
+    },
+    "support.urgency": {
+      "high": 1,
+      "low": 2,
+      "medium": 1
+    }
+  },
+  "ready_for_real_collection": true,
+  "ready_for_training": false,
+  "split_counts": {
+    "held_out": 30
+  },
+  "structurally_valid": true
+}

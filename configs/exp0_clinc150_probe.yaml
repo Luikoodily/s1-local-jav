@@ -1,0 +1,39 @@
+experiment: exp0-clinc150-probe
+dataset: clinc150
+dataset_path: "D:\\Luis-world\\Learnings\\Luis lab\\02-Automation\\jev model ai\\cache\\data\\clinc150\\data_full.json"
+dataset_commit: 828f8093932c8fe6ca7936c3d2e52903b1c523de
+dataset_license: CC-BY-3.0
+seed: 0
+c_grid: [0.25, 1.0, 4.0]
+oof_splits: 5
+ece_bins: 15
+bootstrap: 1000
+risk_budget: 0.10
+knn_grid: [5, 10, 20]
+ood_quantile: 0.95
+encoder:
+  id: sentence-transformers/all-MiniLM-L6-v2
+  frozen: true
+  pooling: mean
+  normalize: true
+  max_length: 256
+minilm:
+  batch_size: 64
+  max_iter: 200
+tfidf:
+  ngram_max: 2
+  min_df: 2
+  max_features: 30000
+  max_iter: 120
+head: logistic_regression
+temperature:
+  source: out_of_fold
+  fit_on_test: false
+abstention:
+  human_review_is_class: false
+  risk_budget: 0.10
+  require_statistical_guarantee: true
+ood:
+  method: knn
+  enabled: true
+api: false

@@ -1,0 +1,16 @@
+{
+  "event_id": "replace-with-event-id",
+  "example_id": "replace-with-real-id",
+  "label": null,
+  "annotation_status": "needs_human_confirmation",
+  "annotation_source": "human",
+  "annotator_id": "replace-with-annotator-id",
+  "reviewer_id": null,
+  "annotated_at": "2026-12-01T00:00:00+00:00",
+  "explanation": "Template. Not a label.",
+  "ambiguous": false,
+  "missing_information": true,
+  "out_of_scope": false,
+  "requires_human_review": true,
+  "supersedes": null
+}

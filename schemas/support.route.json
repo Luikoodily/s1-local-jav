@@ -1,0 +1,14 @@
+{
+  "id": "support.route",
+  "version": "1.0.0",
+  "task_type": "choice",
+  "head": "fixed_label",
+  "instructions": "Which queue should handle this message?",
+  "options": [
+    {"key": "refund", "text": "The sender wants money returned."},
+    {"key": "replacement", "text": "The sender wants a new item shipped."},
+    {"key": "technical_support", "text": "The product does not work."}
+  ],
+  "thresholds": {"default_min_prob": 0.0},
+  "numeric_range": null
+}

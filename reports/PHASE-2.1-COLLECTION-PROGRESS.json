@@ -1,0 +1,76 @@
+{
+  "real": {
+    "present": true,
+    "origin": "real",
+    "source_groups": 0,
+    "confirmed_source_groups": 0,
+    "examples": 0,
+    "proposed_annotations": 0,
+    "confirmed_annotations": 0,
+    "unresolved_disagreements": 0,
+    "ambiguous_examples": 0,
+    "missing_information_examples": 0,
+    "out_of_scope_examples": 0,
+    "confirmed_per_class": {
+      "support.is_refund": {
+        "no": 0,
+        "yes": 0
+      },
+      "support.route": {
+        "refund": 0,
+        "replacement": 0,
+        "technical_support": 0
+      },
+      "support.urgency": {
+        "low": 0,
+        "medium": 0,
+        "high": 0
+      }
+    },
+    "class_imbalance": false,
+    "duplicate_failures": 0,
+    "redaction_failures": 0,
+    "blocking_issues": 0
+  },
+  "synthetic": {
+    "present": true,
+    "origin": "synthetic",
+    "source_groups": 10,
+    "confirmed_source_groups": 0,
+    "examples": 30,
+    "proposed_annotations": 15,
+    "confirmed_annotations": 0,
+    "unresolved_disagreements": 1,
+    "ambiguous_examples": 5,
+    "missing_information_examples": 8,
+    "out_of_scope_examples": 3,
+    "confirmed_per_class": {
+      "support.is_refund": {
+        "no": 0,
+        "yes": 0
+      },
+      "support.route": {
+        "refund": 0,
+        "replacement": 0,
+        "technical_support": 0
+      },
+      "support.urgency": {
+        "low": 0,
+        "medium": 0,
+        "high": 0
+      }
+    },
+    "class_imbalance": false,
+    "duplicate_failures": 0,
+    "redaction_failures": 0,
+    "blocking_issues": 0
+  },
+  "thresholds": {
+    "confirmed_real_source_groups_before_three_way_split": 30,
+    "confirmed_real_examples_per_class_before_initial_eval": 50
+  },
+  "three_way_split_threshold_met": false,
+  "initial_evaluation_threshold_met": false,
+  "production_ready": false,
+  "note": "Floors come from the research notes. Meeting them is not production readiness. Synthetic rows are not real rows."
+}

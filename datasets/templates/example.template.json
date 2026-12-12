@@ -1,0 +1,11 @@
+{
+  "example_id": "replace-with-real-id",
+  "task_id": "support.route",
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "origin": "real",
+  "input_text": "Replace this with the redacted customer message.",
+  "context": {"subject": "Replace or omit"},
+  "source_group": "thread-or-customer-id",
+  "created_at": "2026-12-01T00:00:00+00:00"
+}

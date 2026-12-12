@@ -1,0 +1,13 @@
+{
+  "id": "support.is_refund",
+  "version": "1.0.0",
+  "task_type": "noul",
+  "head": "fixed_label",
+  "instructions": "Is the sender asking for a refund?",
+  "options": [
+    {"key": "no", "text": "The sender is not asking for money back."},
+    {"key": "yes", "text": "The sender wants money returned."}
+  ],
+  "thresholds": {"default_min_prob": 0.0},
+  "numeric_range": null
+}

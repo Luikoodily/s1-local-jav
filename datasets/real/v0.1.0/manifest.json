@@ -1,0 +1,16 @@
+{
+  "dataset_version": "0.1.0",
+  "origin": "real",
+  "eligible_for_reported_score": false,
+  "eligible_for_training": false,
+  "schema_versions": {
+    "support.route": "1.0.0",
+    "support.is_refund": "1.0.0",
+    "support.urgency": "1.0.0"
+  },
+  "example_count": 0,
+  "annotation_count": 0,
+  "examples_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "annotations_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "created_at": "2026-12-02T06:30:00+00:00"
+}
